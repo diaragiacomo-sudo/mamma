@@ -9,7 +9,7 @@ const castMembers = [
     movies: ["Io e lo zio Buck (1989)", "Mamma, ho perso l'aereo (1990)", "Papà, ho trovato un amico (1991)", "Mamma, ho riperso l'aereo (1992)", "Richie Rich (1994)"],
     curiosities: ["John Hughes gli consigliò di fare il provino per Home Alone dopo aver lavorato con lui in 'Io e lo zio Buck'."],
     awards: ["Young Artist Award", "Nomination ai Golden Globe"],
-    image: "https://images.unsplash.com/photo-1536766820879-059fec98ec0a?w=400&q=80"
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Macaulay_Culkin_1991_B.jpg/500px-Macaulay_Culkin_1991_B.jpg"
   },
   {
     id: 2,
@@ -19,7 +19,7 @@ const castMembers = [
     movies: ["Toro scatenato (1980)", "Arma letale 2 (1989)", "Quei bravi ragazzi (1990)", "Mio cugino Vincenzo (1992)"],
     curiosities: ["Evitava Macaulay Culkin sul set per fargli credere di essere davvero cattivo e fargli avere paura di lui."],
     awards: ["Premio Oscar come Miglior attore non protagonista (Quei bravi ragazzi)"],
-    image: "https://images.unsplash.com/photo-1582233479966-581520743b18?w=400&q=80"
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Cathy_Moriarty_and_Joe_Pesci%2C_1980.jpg/500px-Cathy_Moriarty_and_Joe_Pesci%2C_1980.jpg"
   },
   {
     id: 3,
@@ -29,7 +29,7 @@ const castMembers = [
     movies: ["Scappo dalla città (1991)", "Mamma, ho perso l'aereo (1990)", "Mamma, ho riperso l'aereo (1992)"],
     curiosities: ["L'urlo di Marv quando vede la tarantola è stato mimato; il vero urlo è stato registrato in post-produzione per non spaventare il ragno."],
     awards: ["American Comedy Award (nomination)"],
-    image: "https://images.unsplash.com/photo-1542385151-efd9000785a0?w=400&q=80"
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/DanielStern09TIFF.jpg/500px-DanielStern09TIFF.jpg"
   },
   {
     id: 4,
@@ -39,7 +39,27 @@ const castMembers = [
     movies: ["Beetlejuice (1988)", "Nightmare Before Christmas (1993)", "Schitt's Creek (Serie TV)"],
     curiosities: ["Macaulay Culkin la chiama ancora 'Mamma' quando si incontrano."],
     awards: ["Emmy Award", "Golden Globe"],
-    image: "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&q=80"
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Catherine_O%27Hara_at_SCTV_Day_Toronto_1995_%28f200_s1281_fl2251%29.jpg/500px-Catherine_O%27Hara_at_SCTV_Day_Toronto_1995_%28f200_s1281_fl2251%29.jpg"
+  },
+  {
+    id: 5,
+    name: "John Heard",
+    role: "Peter McCallister",
+    bio: "Attore teatrale e cinematografico. Nel film interpreta il padre di Kevin, un uomo d'affari che si ritrova a gestire l'ansia e la confusione del viaggio dimenticando il figlio a casa.",
+    movies: ["Il bacio della pantera (1982)", "Big (1988)", "Risvegli (1990)", "Mamma, ho riperso l'aereo (1992)", "I Soprano (Serie TV)"],
+    curiosities: ["Pensava che il film sarebbe stato un fallimento, ma dopo averne visto il successo si scusò con il regista Chris Columbus."],
+    awards: ["Emmy Award (nomination)"],
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/JohnHeardActor2010.png/500px-JohnHeardActor2010.png"
+  },
+  {
+    id: 6,
+    name: "Devin Ratray",
+    role: "Buzz McCallister",
+    bio: "Interpreta il fratello maggiore prepotente e bullo di Kevin, famoso per la sua collezione di oggetti stravaganti e la sua immancabile tarantola.",
+    movies: ["Piccole canaglie (1993)", "Dennis la minaccia (1993)", "Nebraska (2013)", "Hustlers (2019)"],
+    curiosities: ["La foto della fidanzata di Buzz che Kevin trova nella sua stanza era in realtà la foto di un ragazzo truccato, perché il regista pensava fosse troppo crudele prendere in giro una vera ragazza."],
+    awards: ["MTV Movie Awards (nomination)"],
+    image: "https://upload.wikimedia.org/wikipedia/commons/2/27/Devin_Ratray_2007.png"
   },
 ];
 

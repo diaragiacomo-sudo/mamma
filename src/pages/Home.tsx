@@ -111,7 +111,7 @@ export default function Home() {
             </div>
             
             <div className="w-32 h-32 rounded-full border-4 border-yellow-100 overflow-hidden mb-4 bg-yellow-50 flex items-center justify-center">
-              <span className="text-6xl">👦🏼</span>
+              <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Macaulay_Culkin_1991_B.jpg/500px-Macaulay_Culkin_1991_B.jpg" alt="Kevin McCallister" className="w-full h-full object-cover" />
             </div>
             
             <h3 className="text-xl font-bold text-[#0f172a] mb-2">Kevin McCallister</h3>
@@ -120,7 +120,7 @@ export default function Home() {
               Un ragazzino sveglio, coraggioso e pieno di creatività.
             </p>
 
-            <Link to="/personaggi/kevin" className="bg-[#475E54] hover:bg-[#34463e] text-white text-sm font-bold py-2 px-6 rounded-full transition-colors w-full">
+            <Link to="/personaggi" className="bg-[#475E54] hover:bg-[#34463e] text-white text-sm font-bold py-2 px-6 rounded-full transition-colors w-full">
               Scopri il personaggio
             </Link>
           </div>
